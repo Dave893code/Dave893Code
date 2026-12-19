@@ -1,0 +1,171 @@
+<!-- Dark Hero Banner (Replace text & colors as needed) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0c4a6e,100:0f766e&height=180&section=header&text=YOUR%20FULL%20NAME&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Senior%20Backend%20Engineer%20%C2%B7%20.NET%2C%20Distributed%20Systems%20and%20Fintech&descAlignY=66&descSize=16" width="100%" alt="Banner" />
+</p>
+
+<!-- Contact Badges -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-YOUR%20NAME-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-YOUR__EMAIL%40GMAIL.COM-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/YOUR_PHONE_NUMBER"><img src="https://img.shields.io/badge/WHATSAPP-CHAT-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <br />
+  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-YOURDOMAIN.COM-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
+
+<!-- Status & Profile Views -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Developer%20Associate%20(AZ--204)-0078D4?style=flat-square" alt="AZ-204" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20work-16A34A?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Based%20in-Nigeria-0284C7?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/Remote%20%2B%20relocation-Open-2563EB?style=flat-square" alt="Remote" />
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+</p>
+
+---
+
+## About me
+
+I build backend systems that scale: **payment processing, interbank lending, KYC and bank integrations, in C#/.NET**, for regulated environments and web platforms. I design event-driven microservices on Kafka, gRPC and modern cloud platforms running on Azure and AWS.
+
+| 10,000+ | < 20 ms | 10+ | 99.9% |
+| :---: | :---: | :---: | :---: |
+| transactions per minute, load-tested Kafka payment processing | API responses with gRPC and event sourcing | bank and payment integrations (NIBSS/BVN, Paystack, Flutterwave, Stripe, VFD...) | uptime on the platform I build for today |
+
+**What sets my work apart:** I verify distributed systems end-to-end against real infrastructure (Kafka, Postgres, live HTTP), not only green test suites. I'm usually the one who finds the bug everyone else's mocks missed.
+
+**Also:** I build AI agents and automation (Claude Code, MCP servers, multi-agent orchestration, LLM APIs, browser automation) and use them every day to ship faster.
+
+---
+
+## Experience
+
+### 🟢 Senior Backend Engineer · [Educat](https://YOUR_EDUCAT_URL)
+**01/2025 – present** · *Education & platform backend systems*
+- Own core backend services (onboarding, unified integrations, notifications, platform workflows) on **.NET 8, Docker and Kubernetes (AKS)**.
+- Built real-time integrations with retries and circuit breakers for high reliability.
+- Designed core platform workflows as a clean state machine advanced by **Kafka** events.
+- Built idempotent registration that resolves concurrent-registration races at the database level.
+- Fixed latent defects in JWT validation and unbounded auth calls to cut response times significantly.
+
+![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### CTO & Solutions Architect · [SwissPay](https://YOUR_SWISSPAY_URL)
+**2025 – 2026** · *Tap-to-pay platform turning a smartphone into a payment terminal (NFC, QR, BLE, offline payments)*
+- Owned the architecture for 1,000–10,000 merchants and users: a 7-project **Clean Architecture / DDD** solution on **.NET 9**.
+- Kafka payment processing load-tested at **10,000+ transactions per minute** with sub-second latency; API responses under 20 ms with gRPC and event sourcing.
+- Unified six payment and banking providers (Paystack, Flutterwave, Stripe, SageCloud, ErcasPay, Reloadly) behind one API with reconciliation.
+- Zero-downtime encryption-key rotation; cut CI/CD from 4–6 hours to 20–30 minutes (~10x).
+
+![.NET 9](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
+![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
+![Paystack](https://img.shields.io/badge/Paystack-00C3F7?style=flat-square)
+![Flutterwave](https://img.shields.io/badge/Flutterwave-F5A623?style=flat-square)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### Solutions Architect & Project Lead · LetsMeet
+**03/2025 – 11/2025** · *Social and events platform*
+- Real-time backend on .NET with an event-driven **SignalR** chat hub.
+- PostgreSQL spatial matchmaking with **Azure Maps** for proximity-based discovery.
+- Stripe payments with multi-secret webhook verification, plus a referral/points scheme.
+
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS%20spatial-336791?style=flat-square)
+![Azure Maps](https://img.shields.io/badge/Azure%20Maps-0078D4?style=flat-square)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+
+### Backend & Mobile Engineer · Useri
+**2026** · *Agro-logistics platform*
+- .NET backend, admin portal and Flutter app (BLoC, on-device OCR, Gemini, Shorebird over-the-air updates, Sentry).
+- Paystack webhook validation with multiple secrets.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
+![Paystack](https://img.shields.io/badge/Paystack-00C3F7?style=flat-square)
+
+### Lead Developer · Virtual360 MevTech
+*E-learning platform with free and premium courses*
+- Modular **.NET 8** platform with Stripe subscriptions and content delivery through Azure + CDN, plus web and Flutter mobile clients.
+
+![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Azure CDN](https://img.shields.io/badge/Azure%20CDN-0078D4?style=flat-square)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+### Instructor & Mentor · Codeweb Coding Academy
+**12/2021 – 04/2024**
+- Taught the backend .NET curriculum and mentored junior and intermediate developers.
+
+<details>
+<summary><b>Earlier roles (2015 – 2022)</b></summary>
+<br />
+- Add any earlier experience or internships here.
+</details>
+
+---
+
+## Tech stack
+
+**Languages**  
+![Languages](https://skillicons.dev/icons?i=cs,dotnet,py,ts,js,dart,php,c,cpp)
+
+**Backend frameworks**  
+![Backend](https://skillicons.dev/icons?i=dotnet,nodejs,express,laravel,django)  
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square)
+![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square)
+![Dapper](https://img.shields.io/badge/Dapper-1F2937?style=flat-square)
+![Blazor / Razor](https://img.shields.io/badge/Blazor%20%2F%20Razor-512BD4?style=flat-square)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square)
+![Hangfire](https://img.shields.io/badge/Hangfire-1D4ED8?style=flat-square)
+![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=flat-square)
+
+**Distributed systems & messaging**  
+![Messaging](https://skillicons.dev/icons?i=kafka,rabbitmq)  
+![Temporal](https://img.shields.io/badge/Temporal-111827?style=flat-square)
+![gRPC](https://img.shields.io/badge/gRPC-0EA5E9?style=flat-square)
+![Event sourcing](https://img.shields.io/badge/Event%20sourcing-374151?style=flat-square)
+![CQRS / DDD](https://img.shields.io/badge/CQRS%20%2F%20DDD-374151?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-374151?style=flat-square)
+
+**Databases**  
+![Databases](https://skillicons.dev/icons?i=postgres,redis,cassandra,mysql,mongodb,elasticsearch,sqlite)  
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+
+**Cloud & DevOps**  
+![Cloud](https://skillicons.dev/icons?i=azure,aws,kubernetes,docker,terraform,githubactions,linux,git,github)
+
+**Mobile & frontend**  
+![Frontend](https://skillicons.dev/icons?i=flutter,react,angular,vue,electron,tailwind,bootstrap,sass,html,css)
+
+**Tools**  
+![Tools](https://skillicons.dev/icons?i=visualstudio,vscode,postman,figma)
+
+---
+
+## Certifications & education
+
+- **Microsoft Certified: Azure Developer Associate (AZ-204)**
+- **B.Sc. Computer Science** – University Name
+- **Courses:** Microsoft .NET Development · IBM Software Development · Codeweb Coding Academy Full-Stack Web Development
+
+---
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Dave893Code&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <b>Hiring for backend, platform or fintech engineering?</b> Let's talk — <a href="mailto:YOUR_EMAIL@gmail.com">adekunledavis09@gmail.com</a> · <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
+</p>
