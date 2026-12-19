@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260" role="img" aria-label="Adekunle David — Full-Stack and Senior Backend Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="60%" stop-color="#292524" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bgGrad)" />
+
+  
+  <path fill="#ea580c" fill-opacity="0.22">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+        M0,210 Q300,175 600,210 T1200,210 L1200,260 L0,260 Z;
+        M0,215 Q300,245 600,210 T1200,215 L1200,260 L0,260 Z;
+        M0,210 Q300,175 600,210 T1200,210 L1200,260 L0,260 Z
+      " />
+  </path>
+
+  
+  <rect x="64" y="54" width="92" height="6" rx="3" fill="url(#accentGrad)">
+    <animate attributeName="width" values="72;128;72" dur="4s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <text x="64" y="116" fill="#ffffff" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">
+    Adekunle David
+  </text>
+  <text x="64" y="156" fill="#fdba74" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="22" font-weight="600">
+    Full-Stack &amp; Senior Backend Engineer
+  </text>
+  <text x="64" y="192" fill="#e7e5e4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">
+    C# / .NET · ASP.NET Core MVC · PHP · JavaScript · Next.js · React · Node.js · Swift · Dart · Flutter
+  </text>
+</svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260" role="img" aria-label="Adekunle David — Full-Stack and Senior Backend Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="60%" stop-color="#292524" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bgGrad)" />
+
+  
+  <path fill="#ea580c" fill-opacity="0.22">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+        M0,210 Q300,175 600,210 T1200,210 L1200,260 L0,260 Z;
+        M0,215 Q300,245 600,210 T1200,215 L1200,260 L0,260 Z;
+        M0,210 Q300,175 600,210 T1200,210 L1200,260 L0,260 Z
+      " />
+  </path>
+
+  
+  <rect x="64" y="54" width="92" height="6" rx="3" fill="url(#accentGrad)">
+    <animate attributeName="width" values="72;128;72" dur="4s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <text x="64" y="116" fill="#ffffff" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">
+    Adekunle David
+  </text>
+  <text x="64" y="156" fill="#fdba74" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="22" font-weight="600">
+    Full-Stack &amp; Senior Backend Engineer
+  </text>
+  <text x="64" y="192" fill="#e7e5e4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">
+    C# / .NET · ASP.NET Core MVC · PHP · JavaScript · Next.js · React · Node.js · Swift · Dart · Flutter
+  </text>
+</svg>
