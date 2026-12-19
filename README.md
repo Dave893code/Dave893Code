@@ -1,6 +1,6 @@
 <!-- Animated Waving Hero Banner -->
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Adekunle David — Full-Stack and Senior Backend Engineer" />
+  <img src="banner.svg" width="100%" alt="Adekunle David — Full-Stack and Senior Backend Engineer" />
 </p>
 
 <!-- Animated Typing Tagline -->
