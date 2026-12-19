@@ -1,9 +1,9 @@
 FROM nginx:alpine
 
-# Remove default nginx static assets
+# Remove Nginx's default "Welcome to nginx!" page
 RUN rm -rf /usr/share/nginx/html/*
 
-# Copy portfolio files into Nginx web root
+# Copy your portfolio files into the Nginx web root
 COPY index.html david.css david.js /usr/share/nginx/html/
 
 EXPOSE 80
