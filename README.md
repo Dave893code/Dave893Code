@@ -1,11 +1,16 @@
-<!-- Animated Waving Hero Banner -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dave893code/Dave893Code/main/banner.svg" width="100%" alt="Adekunle David — Full-Stack and Senior Backend Engineer" />
-</p>
+<!-- Hero Header (Never Breaks on GitHub) -->
+<div align="center">
+
+# Adekunle David
+
+**Full-Stack &amp; Senior Backend Engineer**  
+`C# / .NET` · `ASP.NET Core MVC` · `PHP` · `JavaScript` · `Next.js` · `React` · `Tailwind CSS` · `Node.js` · `Swift` · `Dart` · `Flutter`
+
+</div>
 
 <!-- Animated Typing Tagline -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Senior+Backend+Engineer+%7C+C%23+.NET%2C+React+%26+Node.js;Event-Driven+Microservices+%7C+Kafka+%7C+gRPC+%7C+Azure+%26+AWS;Creator+of+Studenthub+%26+SmartEstate+(MVC%2C+Tailwind%2C+React);AI+Agents%2C+Automation+%26+High-Reliability+API+Design" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Senior+Backend+Engineer+%7C+C%23+.NET%2C+React+%26+Node.js;Event-Driven+Microservices+%7C+Kafka+%7C+gRPC+%7C+Azure+%26+AWS;Creator+of+Studenthub+%26+SmartEstate+(MVC%2C+Tailwind%2C+React);AI+Agents%2C+Automation+%26+High-Reliability+API+Design" alt="Typing SVG" />
 </p>
 
 <!-- Contact Badges -->
@@ -13,7 +18,7 @@
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-Adekunle%20David-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:adekunledavis09@gmail.com"><img src="https://img.shields.io/badge/EMAIL-adekunledavis09%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/2347043896969"><img src="https://img.shields.io/badge/WHATSAPP-CHAT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://davexe.onrender.com"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <!-- Status & Profile Views -->
@@ -199,10 +204,11 @@ I build end-to-end systems that scale: **payment processing, interbank lending, 
 </p>
 
 <p align="center">
-  <b>Hiring for backend, full-stack, platform or fintech engineering?</b> Let's talk — <a href="mailto:adekunledavis09@gmail.com">adekunledavis09@gmail.com</a> · <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
+  <b>Hiring for backend, full-stack, platform or fintech engineering?</b> Let's talk — <a href="mailto:adekunledavis09@gmail.com">adekunledavis09@gmail.com</a> · <a href="https://davexe.onrender.com">Portfolio</a> · <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
 </p>
 
-<!-- Animated Waving Footer -->
+<!-- Clean Footer -->
+---
 <p align="center">
-  <img src="./footer.svg" width="100%" alt="Footer Wave" />
+  <sub>Built by Adekunle David · <a href="https://davexe.onrender.com">davexe.onrender.com</a></sub>
 </p>
