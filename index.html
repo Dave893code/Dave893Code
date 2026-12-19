@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Adekunle David's software engineering portfolio featuring full-stack web, mobile, and backend systems built with C#/.NET, PHP, JavaScript, Next.js, React, Swift, Dart, Flutter, SQL, and NoSQL."
+      content="Adekunle David's software engineering portfolio featuring full-stack web, mobile, and distributed backend systems built with C#/.NET, PHP, JavaScript, Next.js, React, Swift, Dart, Flutter, SQL, NoSQL, Kafka, and gRPC."
     />
     <title>Adekunle David | Full-Stack Web, Mobile &amp; Backend Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,26 +19,28 @@
   </head>
   <body>
     <header class="site-header" id="top">
-      <nav class="nav container">
-        <a class="logo" href="#top" aria-label="Adekunle David portfolio home">
-          <span>A</span>dekunle David
-        </a>
-        <button
-          class="nav-toggle"
-          aria-label="Toggle menu"
-          aria-expanded="false"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <ul class="nav-links">
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#blog">Blog</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+      <div class="nav-wrap">
+        <nav class="nav" aria-label="Primary Navigation">
+          <a class="logo" href="#top" aria-label="Adekunle David portfolio home">
+            <span>A</span>dekunle David
+          </a>
+          <button
+            class="nav-toggle"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#blog">Writing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
 
       <section class="hero container reveal">
         <div class="hero-copy">
@@ -47,10 +49,15 @@
             Adekunle David builds scalable web platforms, mobile apps &amp;
             backend systems.
           </h1>
+          <div class="hero-rotating-role">
+            <span>Specializing in</span>
+            <span id="rotatingRole" class="rotating-text">C# / .NET 8 &amp; 9 · Distributed Systems</span>
+          </div>
           <p>
-            I design and ship high-reliability applications using C#/.NET,
-            ASP.NET Core MVC, PHP, JavaScript, Next.js, React, Tailwind CSS,
-            Node.js, Swift, Dart, and Flutter.
+            I design and ship high-reliability applications across fintech payments,
+            event-driven microservices, real-time web interfaces, and cross-platform
+            mobile apps using C#/.NET, ASP.NET Core MVC, PHP, JavaScript, Next.js,
+            React, Tailwind CSS, Node.js, Swift, Dart, and Flutter.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projects">View Projects</a>
@@ -64,7 +71,7 @@
         </div>
         <div class="hero-visual">
           <img
-            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80"
+            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="Laptop with code editor"
             loading="lazy"
           />
@@ -80,13 +87,15 @@
     <main>
       <section class="section container reveal" id="projects">
         <div class="section-head">
-          <p class="eyebrow">Portfolio</p>
-          <h2>Featured Projects</h2>
+          <div>
+            <p class="eyebrow">Portfolio</p>
+            <h2>Featured Projects</h2>
+          </div>
         </div>
         <div class="projects-grid">
           <article class="project-card">
             <img
-              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
               alt="Studenthub social networking platform"
               loading="lazy"
             />
@@ -95,7 +104,8 @@
               <p>
                 Full-stack student networking &amp; learning platform built with
                 ASP.NET Core MVC (C#), SQL Server, Tailwind CSS, React, Next.js,
-                Node.js, and SignalR real-time messaging.
+                Node.js, and SignalR real-time messaging with responsive feed
+                filtering and persistent media handling.
               </p>
               <a
                 href="https://github.com/Dave893Code"
@@ -108,16 +118,17 @@
 
           <article class="project-card">
             <img
-              src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80"
+              src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
               alt="SmartEstate real estate platform"
               loading="lazy"
             />
             <div class="project-content">
               <h3>SmartEstate Property Platform</h3>
               <p>
-                End-to-end real estate listings and management platform featuring
-                C#/.NET MVC, PHP, JavaScript, Next.js, React, Tailwind CSS,
-                Node.js, and Flutter/Dart mobile experiences.
+                End-to-end real estate listings and property management platform
+                featuring C#/.NET MVC, PHP, JavaScript, Next.js, React, Tailwind CSS,
+                Node.js, Paystack webhook verification, and Flutter/Dart mobile
+                experiences.
               </p>
               <a
                 href="https://github.com/Dave893Code"
@@ -130,16 +141,17 @@
 
           <article class="project-card">
             <img
-              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
               alt="Educat and distributed systems architecture"
               loading="lazy"
             />
             <div class="project-content">
               <h3>Educat &amp; Distributed Backends</h3>
               <p>
-                Event-driven .NET 8 microservices, PHP/Node.js APIs, and
-                Flutter/Dart &amp; Swift mobile clients built with Kafka, gRPC,
-                Docker/AKS, and multi-provider payment gateways.
+                Event-driven .NET 8 and .NET 9 microservices, PHP/Node.js APIs,
+                and Flutter/Dart &amp; Swift mobile clients built with Kafka, gRPC,
+                Docker/AKS, idempotent workflows, and multi-provider payment
+                reconciliation.
               </p>
               <a
                 href="https://github.com/Dave893Code"
@@ -155,8 +167,10 @@
       <section class="section section-alt" id="skills">
         <div class="container reveal">
           <div class="section-head">
-            <p class="eyebrow">Expertise</p>
-            <h2>Technical Skills</h2>
+            <div>
+              <p class="eyebrow">Expertise</p>
+              <h2>Technical Skills</h2>
+            </div>
           </div>
 
           <div class="skills-layout">
@@ -202,7 +216,7 @@
         <div class="section-head blog-head">
           <div>
             <p class="eyebrow">Thought Leadership</p>
-            <h2>Latest Blog Posts</h2>
+            <h2>Latest Writing &amp; Notes</h2>
           </div>
           <a class="btn btn-ghost" href="#">Read All</a>
         </div>
@@ -213,7 +227,7 @@
             <h3>Choosing SQL, PostgreSQL, NoSQL &amp; Vector Stores</h3>
             <p>
               Practical trade-offs across relational schemas, document/key-value
-              stores, caching, and search/vector indexing in production apps.
+              stores, caching, and vector/search indexing in production systems.
             </p>
             <a href="#">Read Post</a>
           </article>
@@ -222,7 +236,7 @@
             <h3>Pairing Next.js, React &amp; Tailwind with MVC Backends</h3>
             <p>
               How to structure responsive interfaces, cap media heights cleanly,
-              and keep UI states sharp across screen sizes.
+              and keep UI states predictable across desktop and mobile screens.
             </p>
             <a href="#">Read Post</a>
           </article>
@@ -230,8 +244,8 @@
             <p class="meta">Mobile · 9 min read</p>
             <h3>Shipping Fast Mobile Apps with Flutter, Dart &amp; Swift</h3>
             <p>
-              Practical notes on state management, API integration, and smooth
-              client-server synchronization.
+              Practical notes on state management, resilient API integration, and
+              smooth client-server synchronization.
             </p>
             <a href="#">Read Post</a>
           </article>
@@ -244,8 +258,8 @@
             <p class="eyebrow">Contact</p>
             <h2>Let's Build Something Great</h2>
             <p class="contact-copy">
-              Open to full-stack web, mobile, and backend engineering roles,
-              freelance opportunities, and strategic product collaborations.
+              Open to full-stack web, mobile, and senior backend engineering
+              roles, advisory or contract builds, and product collaborations.
             </p>
             <ul class="contact-list">
               <li>
