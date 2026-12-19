@@ -1,9 +1,11 @@
 FROM nginx:alpine
 
-# Copy your portfolio files into Nginx's public web root
-COPY . /usr/share/nginx/html
+# Remove default nginx static assets
+RUN rm -rf /usr/share/nginx/html/*
 
-# Render routes traffic to port 80
+# Copy portfolio files into Nginx web root
+COPY index.html david.css david.js /usr/share/nginx/html/
+
 EXPOSE 80
 
 CMD ["nginx", "-g", "daemon off;"]
