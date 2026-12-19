@@ -6,8 +6,8 @@
 <!-- Contact Badges -->
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-YOUR%20NAME-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-YOUR__EMAIL%40GMAIL.COM-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://wa.me/YOUR_PHONE_NUMBER"><img src="https://img.shields.io/badge/WHATSAPP-CHAT-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:adekunledavis09@gmail.com"><img src="https://img.shields.io/badge/EMAIL-adekunledavis09@gmail.com%40GMAIL.COM-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/7043896969"><img src="https://img.shields.io/badge/WHATSAPP-CHAT-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <br />
   <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-YOURDOMAIN.COM-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/Based%20in-Nigeria-0284C7?style=flat-square" alt="Location" />
   <img src="https://img.shields.io/badge/Remote%20%2B%20relocation-Open-2563EB?style=flat-square" alt="Remote" />
   <br />
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Dave893Code&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
 ---
@@ -155,7 +155,7 @@ I build backend systems that scale: **payment processing, interbank lending, KYC
 ## Certifications & education
 
 - **Microsoft Certified: Azure Developer Associate (AZ-204)**
-- **B.Sc. Computer Science** – University Name
+- **B.Sc. Computer Science** – Olusegun Agagu University Of Science And Technology (OAUSTECH)
 - **Courses:** Microsoft .NET Development · IBM Software Development · Codeweb Coding Academy Full-Stack Web Development
 
 ---
