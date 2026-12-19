@@ -14,14 +14,26 @@ const EMAILJS_CONFIG = {
 };
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORMSPREE_FORM_ID";
 const RECAPTCHA_SITE_KEY = "6LcP278sAAAAAG5rH3TClAMWxLd03jT40huflqrn";
-const RECAPTCHA_ACTION = "CONTACT_FORM"; // Action to track in reCAPTCHA dashboard
+const RECAPTCHA_ACTION = "CONTACT_FORM";
 
+// Set current year in footer
 if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
 }
 
+// Initialize EmailJS once if available
+if (
+  CONTACT_PROVIDER === "emailjs" &&
+  window.emailjs &&
+  !EMAILJS_CONFIG.publicKey.includes("YOUR_")
+) {
+  window.emailjs.init({ publicKey: EMAILJS_CONFIG.publicKey });
+}
+
+// Mobile navigation toggle
 if (navToggle && navLinks) {
-  navToggle.addEventListener("click", () => {
+  navToggle.addEventListener("click", (event) => {
+    event.stopPropagation();
     const isExpanded = navToggle.getAttribute("aria-expanded") === "true";
     navToggle.setAttribute("aria-expanded", String(!isExpanded));
     navLinks.classList.toggle("open");
@@ -33,22 +45,38 @@ if (navToggle && navLinks) {
       navToggle.setAttribute("aria-expanded", "false");
     });
   });
+
+  // Close menu when clicking outside
+  document.addEventListener("click", (event) => {
+    if (
+      navLinks.classList.contains("open") &&
+      !navLinks.contains(event.target) &&
+      !navToggle.contains(event.target)
+    ) {
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
+  });
 }
 
-const revealOnScroll = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        revealOnScroll.unobserve(entry.target);
-      }
-    });
-  },
-  { threshold: 0.15 },
-);
+// Scroll reveal animation
+if (revealElements.length > 0) {
+  const revealOnScroll = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealOnScroll.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.15 },
+  );
 
-revealElements.forEach((el) => revealOnScroll.observe(el));
+  revealElements.forEach((el) => revealOnScroll.observe(el));
+}
 
+// Contact form submission with reCAPTCHA Enterprise
 if (contactForm && formStatus) {
   contactForm.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -60,6 +88,8 @@ if (contactForm && formStatus) {
 
     const submitBtn = contactForm.querySelector('button[type="submit"]');
     const originalBtnText = submitBtn?.textContent || "Send Message";
+    const tokenInput = document.getElementById("recaptchaToken");
+    const senderName = document.getElementById("name")?.value.trim() || "there";
 
     if (submitBtn) {
       submitBtn.disabled = true;
@@ -69,18 +99,16 @@ if (contactForm && formStatus) {
     formStatus.textContent = "Verifying with security check...";
 
     try {
-      // Generate reCAPTCHA token
-      if (!window.grecaptcha) {
+      if (!window.grecaptcha?.enterprise) {
         throw new Error(
           "reCAPTCHA failed to load. Please refresh and try again.",
         );
       }
 
-      // Wrap grecaptcha.ready in a Promise for proper async handling
       const recaptchaToken = await new Promise((resolve, reject) => {
-        grecaptcha.enterprise.ready(async () => {
+        window.grecaptcha.enterprise.ready(async () => {
           try {
-            const token = await grecaptcha.enterprise.execute(
+            const token = await window.grecaptcha.enterprise.execute(
               RECAPTCHA_SITE_KEY,
               { action: RECAPTCHA_ACTION },
             );
@@ -91,14 +119,14 @@ if (contactForm && formStatus) {
         });
       });
 
-      document.getElementById("recaptchaToken").value = recaptchaToken;
+      if (tokenInput) {
+        tokenInput.value = recaptchaToken;
+      }
 
       if (submitBtn) {
         submitBtn.textContent = "Sending...";
       }
       formStatus.textContent = "Sending your message...";
-
-      // Send form with token
 
       if (CONTACT_PROVIDER === "emailjs") {
         const hasMissingEmailJsConfig =
@@ -118,7 +146,6 @@ if (contactForm && formStatus) {
           );
         }
 
-        window.emailjs.init({ publicKey: EMAILJS_CONFIG.publicKey });
         await window.emailjs.sendForm(
           EMAILJS_CONFIG.serviceId,
           EMAILJS_CONFIG.templateId,
@@ -133,9 +160,7 @@ if (contactForm && formStatus) {
 
         const response = await fetch(FORMSPREE_ENDPOINT, {
           method: "POST",
-          headers: {
-            Accept: "application/json",
-          },
+          headers: { Accept: "application/json" },
           body: new FormData(contactForm),
         });
 
@@ -150,10 +175,11 @@ if (contactForm && formStatus) {
         );
       }
 
-      const name = document.getElementById("name")?.value.trim() || "there";
-      formStatus.textContent = `Thanks ${name}, your message has been sent successfully.`;
+      formStatus.textContent = `Thanks ${senderName}, your message has been sent successfully.`;
       contactForm.reset();
-      document.getElementById("recaptchaToken").value = "";
+      if (tokenInput) {
+        tokenInput.value = "";
+      }
     } catch (error) {
       formStatus.textContent =
         error instanceof Error
