@@ -1,11 +1,11 @@
 <!-- Animated Waving Hero Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Adekunle%20David&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Backend%20Engineer%20%7C%20.NET%2C%20Distributed%20Systems%20%26%20Fintech&descAlignY=62&descSize=16" width="100%" alt="Adekunle David Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Adekunle%20David&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20Senior%20Backend%20Engineer%20%7C%20C%23%20.NET%2C%20React%20%26%20Node.js&descAlignY=62&descSize=16" width="100%" alt="Adekunle David Banner" />
 </p>
 
 <!-- Animated Typing Tagline -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Scalable+Payment+%26+Banking+Systems+in+C%23+%2F+.NET;Event-Driven+Microservices+%7C+Kafka+%7C+gRPC+%7C+Azure+%26+AWS;Creator+of+Studenthub+%26+SmartEstate+Backend+Architectures;AI+Agents%2C+Automation+%26+High-Reliability+API+Design" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Senior+Backend+Engineer+%7C+C%23+.NET%2C+React+%26+Node.js;Event-Driven+Microservices+%7C+Kafka+%7C+gRPC+%7C+Azure+%26+AWS;Creator+of+Studenthub+%26+SmartEstate+(MVC%2C+Tailwind%2C+React);AI+Agents%2C+Automation+%26+High-Reliability+API+Design" alt="Typing SVG" />
 </p>
 
 <!-- Contact Badges -->
@@ -30,7 +30,7 @@
 
 ## About me
 
-I build backend systems that scale: **payment processing, interbank lending, KYC, social networking, and property management APIs in C#/.NET**, engineered for regulated environments and high-traffic platforms. I design event-driven microservices on Kafka, gRPC, and modern cloud infrastructure running on Azure and AWS.
+I build end-to-end systems that scale: **payment processing, interbank lending, KYC, social networking, and property management platforms in C#/.NET, React, Tailwind CSS, and Node.js**, engineered for regulated environments and high-traffic web/mobile applications. I design event-driven microservices on Kafka, gRPC, and modern cloud infrastructure running on Azure and AWS.
 
 | 10,000+ | < 20 ms | 10+ | 99.9% |
 | :---: | :---: | :---: | :---: |
@@ -38,8 +38,8 @@ I build backend systems that scale: **payment processing, interbank lending, KYC
 
 ### What I Focus On
 - **Backend & Distributed Systems:** Clean Architecture, DDD, CQRS, Event-Driven Microservices, Idempotent APIs, and State-Machine Workflows.
+- **Full-Stack Product Delivery:** Building both APIs and responsive user interfaces using **ASP.NET Core MVC (C#)**, **React**, **Tailwind CSS**, **Node.js**, and cross-platform mobile apps (**Flutter**).
 - **Payments & Integrations:** Multi-provider payment gateways, webhook security, automated reconciliation, and bank/KYC verification flows.
-- **Full-Stack Product Delivery:** Connecting robust ASP.NET Core backends with responsive web portals (Razor/React) and cross-platform mobile apps (Flutter).
 - **AI & Automation:** Building AI agents, MCP servers, multi-agent orchestration, LLM integrations, and automated deployment pipelines.
 
 > *"I verify distributed systems end-to-end against real infrastructure (Kafka, Postgres, SQL Server, live HTTP)—not just green unit-test mocks."*
@@ -77,30 +77,34 @@ I build backend systems that scale: **payment processing, interbank lending, KYC
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### Solutions Architect & Project Lead · Studenthub
+### Solutions Architect & Full-Stack Lead · Studenthub
 **03/2025 – 11/2025** · *Student social networking, learning & community platform*
-- Architected and shipped an **ASP.NET Core MVC** & **SQL Server** social platform featuring real-time activity feeds, member discovery, jobs, messaging, and media uploads.
-- Designed responsive, mobile-first social card layouts with dynamic feed filtering (`All`, `Media`, `Code`), notification badges, and unified theming.
-- Hardened relational database schemas, EF Core migrations, and IIS/Plesk production deployment pipelines for smooth uptime and persistent local media storage.
-- Built real-time communication foundations using **SignalR** alongside clean authentication and role-based access control.
+- Architected and built both the **backend and frontend** using **ASP.NET Core MVC (C#)**, **SQL Server**, **Tailwind CSS**, and interactive **React** / **Node.js** modules.
+- Designed responsive, mobile-first social feed cards, media containment, dynamic filtering (`All`, `Media`, `Code`), and real-time notifications across desktop and mobile viewports.
+- Hardened relational database schemas, EF Core migrations, and IIS/Plesk production deployment pipelines for reliable uptime and persistent media storage.
+- Integrated real-time messaging foundations using **SignalR** alongside clean authentication and role-based access control.
 
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![IIS / Plesk](https://img.shields.io/badge/IIS%20%2F%20Plesk-0078D4?style=flat-square)
 
-### Backend & Mobile Engineer · SmartEstate
+### Full-Stack & Mobile Engineer · SmartEstate
 **2026** · *Smart real estate, property listings & management platform*
-- Built the **.NET** backend API, admin management portal, and cross-platform property management workflows (listings, tenant tracking, maintenance requests, and notifications).
+- Built end-to-end **backend APIs and responsive frontend UI** using **ASP.NET Core MVC (C#)**, **React**, **Tailwind CSS**, and **Node.js** tooling for property listings, tenant tracking, and admin portals.
+- Designed modern, mobile-responsive property dashboards, search/filter views, and maintenance request workflows.
 - Integrated secure payment verification, multi-secret webhook validation (**Paystack**), and automated receipt/document generation.
-- Engineered search, filtering, and media storage pipelines for fast property discovery across mobile and desktop clients, backed by structured logging and **Sentry** error tracking.
+- Engineered media storage pipelines, structured logging, and **Sentry** error tracking for reliable cross-device performance.
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Paystack](https://img.shields.io/badge/Paystack-00C3F7?style=flat-square)
 ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
 ### Lead Developer · Virtual360 MevTech
 *E-learning platform with free and premium courses*
@@ -129,8 +133,8 @@ I build backend systems that scale: **payment processing, interbank lending, KYC
 | :--- | :--- | :--- |
 | **Educat** | EdTech / Core Backend | Event-driven workflows, AKS, idempotent onboarding, circuit breakers |
 | **SwissPay** | Fintech / Payments | 10,000+ TPM Kafka pipeline, multi-gateway reconciliation, .NET 9 |
-| **Studenthub** | Social Networking | Real-time feeds, media containment, SignalR, SQL Server, ASP.NET Core MVC |
-| **SmartEstate** | PropTech / Real Estate | Listings API, admin portal, Paystack webhooks, Sentry observability |
+| **Studenthub** | Social Networking | Full-stack ASP.NET Core MVC (C#), React, Tailwind CSS, Node.js, SignalR, SQL Server |
+| **SmartEstate** | PropTech / Real Estate | Full-stack MVC (C#), React, Tailwind CSS, Node.js, Paystack webhooks, Sentry |
 | **Virtual360 MevTech** | E-Learning | Subscription billing, Azure CDN delivery, web + Flutter clients |
 
 ---
@@ -195,7 +199,7 @@ I build backend systems that scale: **payment processing, interbank lending, KYC
 </p>
 
 <p align="center">
-  <b>Hiring for backend, platform or fintech engineering?</b> Let's talk — <a href="mailto:adekunledavis09@gmail.com">adekunledavis09@gmail.com</a> · <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
+  <b>Hiring for backend, full-stack, platform or fintech engineering?</b> Let's talk — <a href="mailto:adekunledavis09@gmail.com">adekunledavis09@gmail.com</a> · <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
 </p>
 
 <!-- Animated Waving Footer -->
