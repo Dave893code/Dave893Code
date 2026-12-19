@@ -1,6 +1,6 @@
 <!-- Animated Waving Hero Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Adekunle%20David&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20Senior%20Backend%20Engineer%20%7C%20C%23%20.NET%2C%20React%20%26%20Node.js&descAlignY=62&descSize=16" width="100%" alt="Adekunle David Banner" />
+  <img src="./banner.svg" width="100%" alt="Adekunle David — Full-Stack and Senior Backend Engineer" />
 </p>
 
 <!-- Animated Typing Tagline -->
