@@ -1,15 +1,20 @@
-<!-- Dark Hero Banner (Replace text & colors as needed) -->
+<!-- Animated Waving Hero Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0c4a6e,100:0f766e&height=180&section=header&text=YOUR%20FULL%20NAME&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Senior%20Backend%20Engineer%20%C2%B7%20.NET%2C%20Distributed%20Systems%20and%20Fintech&descAlignY=66&descSize=16" width="100%" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0c4a6e,100:0f766e&height=210&section=header&text=Adekunle%20David&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Senior%20Backend%20Engineer%20%C2%B7%20.NET%2C%20Distributed%20Systems%20%26%20Fintech&descAlignY=60&descSize=16" width="100%" alt="Adekunle David Banner" />
+</p>
+
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Scalable+Payment+%26+Banking+Systems+in+C%23+%2F+.NET;Event-Driven+Microservices+%7C+Kafka+%7C+gRPC+%7C+Azure+%26+AWS;AI+Agents%2C+Automation+%26+High-Reliability+Backend+Architecture" alt="Typing SVG" />
 </p>
 
 <!-- Contact Badges -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-YOUR%20NAME-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:adekunledavis09@gmail.com"><img src="https://img.shields.io/badge/EMAIL-adekunledavis09@gmail.com%40GMAIL.COM-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://wa.me/7043896969"><img src="https://img.shields.io/badge/WHATSAPP-CHAT-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-Adekunle%20David-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:adekunledavis09@gmail.com"><img src="https://img.shields.io/badge/EMAIL-adekunledavis09%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/2347043896969"><img src="https://img.shields.io/badge/WHATSAPP-CHAT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <br />
-  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-YOURDOMAIN.COM-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-YOURDOMAIN.COM-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <!-- Status & Profile Views -->
@@ -167,5 +172,5 @@ I build backend systems that scale: **payment processing, interbank lending, KYC
 </p>
 
 <p align="center">
-  <b>Hiring for backend, platform or fintech engineering?</b> Let's talk — <a href="mailto:YOUR_EMAIL@gmail.com">adekunledavis09@gmail.com</a> · <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
+  <b>Hiring for backend, platform or fintech engineering?</b> Let's talk — <a href="mailto:adekunledavis09@gmail.com">adekunledavis09@gmail.com</a> · <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
 </p>
