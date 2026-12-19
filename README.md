@@ -1,6 +1,6 @@
 <!-- Animated Waving Hero Banner -->
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Adekunle David — Full-Stack and Senior Backend Engineer" />
+  <img src="./banner.svg" width="100%" alt="Adekunle David — Full-Stack and Senior Backend Engineer" />
 </p>
 
 <!-- Animated Typing Tagline -->
@@ -204,5 +204,5 @@ I build end-to-end systems that scale: **payment processing, interbank lending, 
 
 <!-- Animated Waving Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./footer.svg" width="100%" alt="Footer Wave" />
 </p>
